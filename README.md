@@ -14,7 +14,7 @@ Oura Ring の公式API（Oura API v2）を扱うときの、一般的な判断�
 Claude Code では、次のようにクローンする。
 
 ```bash
-git clone https://github.com/junyatakechi/oura-api-generic-logic-skill.git ~/.claude/skills/oura-api-generic-logic-skill
+git clone https://github.com/takechi-labs/oura-api-generic-logic-skill.git ~/.claude/skills/oura-api-generic-logic-skill
 ```
 
 Codex では、`~/.claude/skills/` を `~/.agents/skills/` に替えてクローンする。
